@@ -1,0 +1,218 @@
+{
+    "experience": {
+        "Bad": [
+            "My recent {serviceName} at {businessName} was quite disappointing.",
+            "I didn’t have a good experience getting my {serviceName} at {businessName}.",
+            "Unfortunately, my {serviceName} at {businessName} fell short of expectations.",
+            "The {serviceName} experience at {businessName} was not satisfying.",
+            "I expected more from my {serviceName} at {businessName}.",
+            "My {serviceName} at {businessName} wasn’t as pleasant as I hoped.",
+            "The {serviceName} at {businessName} could have been much better.",
+            "I left my {serviceName} appointment at {businessName} feeling underwhelmed.",
+            "It wasn’t a very enjoyable {serviceName} experience at {businessName}.",
+            "Overall, my {serviceName} at {businessName} needs improvement."
+        ],
+        "Decent": [
+            "My {serviceName} at {businessName} was okay overall.",
+            "The {serviceName} experience at {businessName} was fairly average.",
+            "I had a decent {serviceName} at {businessName}.",
+            "It was an acceptable {serviceName} experience at {businessName}.",
+            "Nothing extraordinary, but the {serviceName} at {businessName} was fine.",
+            "{businessName} delivered a standard {serviceName} experience.",
+            "The {serviceName} at {businessName} met basic expectations.",
+            "It was a moderate {serviceName} experience at {businessName}.",
+            "The overall vibe during my {serviceName} at {businessName} was alright.",
+            "I’d describe my {serviceName} at {businessName} as average."
+        ],
+        "Good": [
+            "I had a pleasant {serviceName} experience at {businessName}.",
+            "Overall, a good {serviceName} at {businessName}.",
+            "The {serviceName} at {businessName} met my expectations nicely.",
+            "It was a satisfying {serviceName} experience at {businessName}.",
+            "I enjoyed my {serviceName} at {businessName}.",
+            "{businessName} provided a good {serviceName} experience overall.",
+            "My {serviceName} at {businessName} was enjoyable.",
+            "A solid and positive {serviceName} experience at {businessName}.",
+            "The atmosphere at {businessName} made it a good {serviceName}.",
+            "I walked away happy after getting my {serviceName} at {businessName}."
+        ],
+        "Better": [
+            "I truly enjoyed my {serviceName} at {businessName}.",
+            "The {serviceName} experience at {businessName} was excellent.",
+            "The {serviceName} at {businessName} exceeded my expectations.",
+            "A wonderful {serviceName} experience overall at {businessName}.",
+            "I was genuinely impressed by my {serviceName} at {businessName}.",
+            "{businessName} delivered a fantastic {serviceName} experience.",
+            "My {serviceName} at {businessName} was highly recommended.",
+            "It was a delightful {serviceName} experience at {businessName}.",
+            "{businessName} stands out for a great {serviceName}.",
+            "One of the better {serviceName} experiences I’ve had recently at {businessName}."
+        ],
+        "Best": [
+            "Absolutely outstanding {serviceName} experience at {businessName}!",
+            "One of the best places I’ve visited — getting my {serviceName} done at {businessName} was amazing.",
+            "{businessName} delivered an exceptional {serviceName} experience.",
+            "I was blown away by my {serviceName} at {businessName}.",
+            "Truly a top-notch {serviceName} experience at {businessName}.",
+            "Everything about my {serviceName} at {businessName} exceeded expectations.",
+            "An unforgettable {serviceName} experience at {businessName}.",
+            "When it comes to my {serviceName}, {businessName} sets a high standard for quality.",
+            "Easily one of my favorite places now — got a great {serviceName} at {businessName}.",
+            "I can confidently say {businessName} offers a superb {serviceName}."
+        ]
+    },
+    "staff": {
+        "Bad": [
+            "The staff seemed inattentive.",
+            "Customer service needs improvement.",
+            "The team could be more professional.",
+            "Staff interaction was not very pleasant.",
+            "The service from staff was below expectations.",
+            "The employees appeared disengaged.",
+            "Friendliness was lacking among the staff.",
+            "The staff didn’t seem very welcoming.",
+            "There is room for improvement in service quality.",
+            "Staff responsiveness could be better."
+        ],
+        "Decent": [
+            "The staff was okay overall.",
+            "Service was acceptable.",
+            "Staff interaction was decent.",
+            "The team handled things reasonably well.",
+            "Employees were fairly attentive.",
+            "Customer service met basic expectations.",
+            "Staff behavior was neutral.",
+            "The service experience was standard.",
+            "The team did an adequate job.",
+            "No major issues with the staff."
+        ],
+        "Good": [
+            "The staff was friendly and helpful.",
+            "I appreciated the polite service.",
+            "Employees were welcoming.",
+            "The team was attentive and courteous.",
+            "Staff made the visit smoother.",
+            "Customer service was pleasant.",
+            "The team handled everything professionally.",
+            "Service quality was good.",
+            "Staff interaction added to the experience.",
+            "The employees were supportive and responsive."
+        ],
+        "Better": [
+            "The staff was very professional and warm.",
+            "Service was impressive and attentive.",
+            "The team went out of their way to help.",
+            "Employees were highly accommodating.",
+            "Staff created a welcoming environment.",
+            "Customer service exceeded expectations.",
+            "The team handled everything flawlessly.",
+            "Staff made the visit enjoyable.",
+            "Professionalism was clearly visible.",
+            "The service was top-tier."
+        ],
+        "Best": [
+            "The staff was exceptional  truly outstanding service.",
+            "Incredibly friendly and professional team.",
+            "Staff went above and beyond in every way.",
+            "Customer service was absolutely phenomenal.",
+            "The team made me feel valued and appreciated.",
+            "Service quality was unmatched.",
+            "Employees showed genuine care and attention.",
+            "The staff created a perfect experience.",
+            "Every interaction with the team was wonderful.",
+            "The level of professionalism was remarkable."
+        ]
+    },
+    "cleanliness": {
+        "Bad": [
+            "The place needs better maintenance.",
+            "Cleanliness was below expectations.",
+            "Hygiene standards could be improved.",
+            "The environment didn’t feel very clean.",
+            "More attention to cleanliness is needed.",
+            "The space looked somewhat untidy.",
+            "Cleanliness was lacking in certain areas.",
+            "It didn’t feel well-maintained.",
+            "Upkeep could be better.",
+            "The surroundings require improvement."
+        ],
+        "Decent": [
+            "The place was reasonably clean.",
+            "Cleanliness was acceptable.",
+            "The space looked fairly maintained.",
+            "Hygiene standards were decent.",
+            "It was moderately clean.",
+            "The environment was alright.",
+            "Cleanliness met basic expectations.",
+            "The area was generally tidy.",
+            "Maintenance was satisfactory.",
+            "The place was fine overall."
+        ],
+        "Good": [
+            "The place was clean and well-kept.",
+            "I appreciated the tidy environment.",
+            "Everything looked neat and organized.",
+            "Cleanliness added to the positive experience.",
+            "The space was well-maintained.",
+            "Hygiene standards were good.",
+            "The environment felt fresh and clean.",
+            "It was a well-kept establishment.",
+            "The area was properly maintained.",
+            "Clean surroundings made the visit better."
+        ],
+        "Better": [
+            "Very clean and well-organized space.",
+            "Impressively maintained environment.",
+            "The place was spotless and inviting.",
+            "Cleanliness standards were high.",
+            "The environment felt premium and tidy.",
+            "Everything was neatly arranged.",
+            "Hygiene was clearly prioritized.",
+            "The upkeep was excellent.",
+            "The surroundings were pristine.",
+            "The place looked professionally maintained."
+        ],
+        "Best": [
+            "Absolutely spotless and impeccably maintained.",
+            "The cleanliness was outstanding.",
+            "One of the cleanest places I’ve visited.",
+            "Immaculate environment throughout.",
+            "Hygiene standards were exceptional.",
+            "Everything looked perfectly maintained.",
+            "The space was flawlessly clean.",
+            "Truly impressive attention to cleanliness.",
+            "The environment felt luxurious and pristine.",
+            "Cleanliness exceeded all expectations."
+        ]
+    },
+    "recommendation": {
+        "low": [
+            "There is significant room for improvement.",
+            "I hope to see improvements in the future.",
+            "Could be better with some changes.",
+            "Not fully satisfied with the experience.",
+            "Expecting better next time."
+        ],
+        "average": [
+            "An average experience overall.",
+            "It was decent but can improve.",
+            "Reasonable choice for the price.",
+            "Fairly standard experience.",
+            "Could improve to stand out more."
+        ],
+        "good": [
+            "Would recommend giving it a try.",
+            "A solid option overall.",
+            "Worth visiting at least once.",
+            "A good choice in the area.",
+            "Recommended for a pleasant experience."
+        ],
+        "high": [
+            "Highly recommended!",
+            "Definitely worth visiting again.",
+            "Will surely return in the future.",
+            "Strongly recommend this place.",
+            "A must-visit spot!"
+        ]
+    }
+}
